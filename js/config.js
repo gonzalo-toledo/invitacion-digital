@@ -8,7 +8,7 @@ const config = {
   // DATOS PRINCIPALES
   // ============================================
   festejante: {
-    nombre: "Nombre de la festejante",
+    nombre: "Sofia",
     fotoHero: "img/hero.jpg", // Imagen principal (recomendado 800x1200px)
     fotoGaleria: [
       "img/galeria-1.jpg",
@@ -122,7 +122,7 @@ const config = {
   // ============================================
   apariencia: {
     // Paletas: classic-gold, modern-minimal, romantic-blush, navy-night
-    paleta: "navy-night",
+    paleta: "romantic-blush",
   }
 };
 
